@@ -1,12 +1,12 @@
 {
   "schema_version": "1.0.0",
-  "asset_size_bytes": 79697872,
-  "asset_count": 99,
-  "file_count": 36,
+  "asset_size_bytes": 79875179,
+  "asset_count": 100,
+  "file_count": 37,
   "pages": [
     {
       "url": "_v1/assets-00000.json",
-      "hash": "SHA256:c179c55393292c11e42af076465fb227db635c0f57e85a014866fb806784e567"
+      "hash": "SHA256:554a066248d502d84469b737c6fbcd428546ae5f5749ef6018f97c36279450df"
     }
   ],
   "catalogs": [
@@ -30,6 +30,13 @@
         "126f9328-c3f0-4ebc-a9f0-c8c5d85b2273"
       ],
       "simple_name": "GNs-Basics"
+    },
+    {
+      "path": "GNs/Fences",
+      "uuids": [
+        "eee6575c-95ab-4195-ba88-7d75e388c021"
+      ],
+      "simple_name": "GNs-Fences"
     },
     {
       "path": "Mat",
