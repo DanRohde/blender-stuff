@@ -3742,14 +3742,14 @@
         "Geometry Nodes/chain-link_fence.blend"
       ],
       "bl_versions": {
-        "min": "5.2"
+        "min": "5.3"
       },
       "thumbnail": {
         "url": "Geometry%20Nodes/chain-link_fence_thumbnails/Nodetree/chain-link-fence-jb75.webp",
-        "hash": "SHA256:ac6b698a9e7851faf51b1c6f33491199493650070b8b24eb7bdc544028eaee36"
+        "hash": "SHA256:47778dd14bf635db830177c2aa63a1b8d44a41db9d349744183852af0a69568b"
       },
       "meta": {
-        "catalog_id": "def1c867-6eb5-465d-b201-508314f31dbd",
+        "catalog_id": "eee6575c-95ab-4195-ba88-7d75e388c021",
         "properties": [
           {
             "name": "type",
@@ -32525,9 +32525,9 @@
     },
     {
       "path": "Geometry Nodes/chain-link_fence.blend",
-      "size_in_bytes": 268731,
-      "hash": "SHA256:1bbf17308bb300d7034c2bb5b34e58f1347b339e20d9d6d0802211d1f795968e",
-      "blender_version": "5.2.45",
+      "size_in_bytes": 260081,
+      "hash": "SHA256:c02b939aaf1aa27ed91e4a94f083523e670e5a2f6269e662f9d49075e6c56f32",
+      "blender_version": "5.3.31",
       "url": "Geometry%20Nodes/chain-link_fence.blend"
     },
     {
