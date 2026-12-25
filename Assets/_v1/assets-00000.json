@@ -9911,6 +9911,88 @@
                     ]
                   },
                   {
+                    "name": "Socket_24",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Pillar Bevel Offset"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Offset for left side of source of edge, viewed from source"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 65554
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.004999999888241291
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_25",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Pillar Bevel Segments"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "How many pieces is an edge beveled into, or, for vertex bevels, how many segments on the arcs between the edges."
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": 1
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 2147483647
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 8
+                      }
+                    ]
+                  },
+                  {
                     "name": "Socket_17",
                     "type": "IDP_GROUP",
                     "value": [
@@ -10030,6 +10112,32 @@
                         "name": "default_value",
                         "type": "IDP_FLOAT",
                         "value": 0.009999999776482582
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_26",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Shade Smooth"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": true
                       }
                     ]
                   },
@@ -34646,8 +34754,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/hunter_fence.blend",
-      "size_in_bytes": 210435,
-      "hash": "SHA256:2dd1dd88d671087c75d172f5bf313ca16a2d005a8c9f760ffe88e055f78e2776",
+      "size_in_bytes": 215975,
+      "hash": "SHA256:13a5cb5434885eb0c9a49378de7ce28c7ebae734cd343d7323c9d933f5846424",
       "url": "Geometry%20Nodes/Fences/hunter_fence.blend",
       "blender_version": "5.3.31"
     },
