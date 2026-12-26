@@ -2,7 +2,7 @@
   "api_versions": {
     "v1": {
       "url": "_v1/asset-index.json",
-      "hash": "SHA256:d7e6774543b528d100c538e8af1c12839b19a8b9db7727683d8578a99b65681c"
+      "hash": "SHA256:2d5d1d171b4a8de700d29ff43e78c269d02bcc6233ccd941464fc3466ea38b80"
     }
   },
   "name": "JB's Strange Remote Asset Library",

@@ -1,0 +1,10 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+ff23b92c-056a-411e-b25d-63628d4a0d0a:GNs:GNs
+f002d993-cb93-44d7-be22-4517325194ea:GNs/Fences:GNs-Fences
