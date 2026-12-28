@@ -8048,7 +8048,7 @@
       },
       "thumbnail": {
         "url": "Geometry%20Nodes/Fences/classic_fence1_thumbnails/Nodetree/classic-fence-1-jb75.webp",
-        "hash": "SHA256:cc6032faad7f65881a5dfaf48b9491ed3a4a8078ddb74ca115dbb260233f1880"
+        "hash": "SHA256:e4d3ae9b414b3dae001f7ac4d6bf7d9dd7e51f8a0ac461d0df09638f3f97d308"
       },
       "meta": {
         "catalog_id": "f002d993-cb93-44d7-be22-4517325194ea",
@@ -8252,6 +8252,88 @@
                     ]
                   },
                   {
+                    "name": "Socket_38",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Slat Height Factor"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -10000.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 10000.0
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 1.0
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_39",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Slat Height Sine Range Max"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -10000.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 10000.0
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      }
+                    ]
+                  },
+                  {
                     "name": "Socket_31",
                     "type": "IDP_GROUP",
                     "value": [
@@ -8340,7 +8422,7 @@
                       {
                         "name": "name",
                         "type": "IDP_STRING",
-                        "value": "Crossbar Offset"
+                        "value": "Crossbar Upper Offset"
                       },
                       {
                         "name": "type",
@@ -8360,7 +8442,7 @@
                       {
                         "name": "min",
                         "type": "IDP_FLOAT",
-                        "value": -3.4028234663852886e+38
+                        "value": -3.402820018375656e+38
                       },
                       {
                         "name": "max",
@@ -8371,6 +8453,47 @@
                         "name": "default_value",
                         "type": "IDP_FLOAT",
                         "value": 0.29999998211860657
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_37",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Crossbar Lower Offset"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 65554
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -3.402820018375656e+38
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.402820018375656e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.30000001192092896
                       }
                     ]
                   },
@@ -8535,6 +8658,47 @@
                         "name": "default_value",
                         "type": "IDP_INT",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_36",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Spike Scale"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 5.960464477539063e-08
                       }
                     ]
                   },
@@ -35706,8 +35870,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 186861,
-      "hash": "SHA256:a59e6c44fe752c6b0213c58eaa5252ddb5223891955f953471cb0d722260e86b",
+      "size_in_bytes": 191082,
+      "hash": "SHA256:c32c5a769e070ca69d01c253b35bbb0c598e4207549cccc5d20795cda8b8fbd3",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
