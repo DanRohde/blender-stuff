@@ -8048,7 +8048,7 @@
       },
       "thumbnail": {
         "url": "Geometry%20Nodes/Fences/classic_fence1_thumbnails/Nodetree/classic-fence-1-jb75.webp",
-        "hash": "SHA256:e4d3ae9b414b3dae001f7ac4d6bf7d9dd7e51f8a0ac461d0df09638f3f97d308"
+        "hash": "SHA256:53b3c038fa082dc3534b69e1507e9afdbde8adff7c4f14d4ca130838a190871d"
       },
       "meta": {
         "catalog_id": "f002d993-cb93-44d7-be22-4517325194ea",
@@ -8125,6 +8125,105 @@
                         "name": "default_value",
                         "type": "IDP_FLOAT",
                         "value": 1.2000000476837158
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_35",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Shade Smooth"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": true
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_45",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Realize"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_43",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Slat"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": true
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_27",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Slat Material"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 13
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
                       }
                     ]
                   },
@@ -8248,6 +8347,70 @@
                         "name": "default_value",
                         "type": "IDP_FLOAT",
                         "value": 0.019999999552965164
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_40",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Split Curve Edges"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 15
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "items",
+                        "type": "IDP_GROUP",
+                        "value": [
+                          {
+                            "name": "Yes",
+                            "type": "IDP_GROUP",
+                            "value": [
+                              {
+                                "name": "value",
+                                "type": "IDP_INT",
+                                "value": 0
+                              },
+                              {
+                                "name": "description",
+                                "type": "IDP_STRING",
+                                "value": ""
+                              }
+                            ]
+                          },
+                          {
+                            "name": "No",
+                            "type": "IDP_GROUP",
+                            "value": [
+                              {
+                                "name": "value",
+                                "type": "IDP_INT",
+                                "value": 1
+                              },
+                              {
+                                "name": "description",
+                                "type": "IDP_STRING",
+                                "value": ""
+                              }
+                            ]
+                          }
+                        ]
                       }
                     ]
                   },
@@ -8412,6 +8575,114 @@
                         "name": "default_value",
                         "type": "IDP_INT",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_36",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Spike Scale"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 5.960464477539063e-08
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_10",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Spike Height"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 65554
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -10000.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 10000.0
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.10000000149011612
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_44",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Crossbar"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": true
                       }
                     ]
                   },
@@ -8662,88 +8933,6 @@
                     ]
                   },
                   {
-                    "name": "Socket_36",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Spike Scale"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 3.4028234663852886e+38
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 5.960464477539063e-08
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_10",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Spike Height"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 65554
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": -10000.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 10000.0
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 0.10000000149011612
-                      }
-                    ]
-                  },
-                  {
                     "name": "Socket_26",
                     "type": "IDP_GROUP",
                     "value": [
@@ -8765,34 +8954,13 @@
                     ]
                   },
                   {
-                    "name": "Socket_27",
+                    "name": "Socket_15",
                     "type": "IDP_GROUP",
                     "value": [
                       {
                         "name": "name",
                         "type": "IDP_STRING",
-                        "value": "Slat Material"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 13
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_35",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Shade Smooth"
+                        "value": "Nail"
                       },
                       {
                         "name": "type",
@@ -8808,6 +8976,150 @@
                         "name": "default_value",
                         "type": "IDP_BOOL",
                         "value": true
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_25",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Nail Material"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 13
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_11",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Nail Radius"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "The radius of the cylinder"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 65554
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.005000000353902578
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_12",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Nail Head Thickness"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "The height of the cylinder"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 65554
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.005000000353902578
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_13",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Nail Vertices"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "The number of vertices on the top and bottom circles"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": 3
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 512
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 6
                       }
                     ]
                   },
@@ -9254,176 +9566,6 @@
                         "value": 9
                       }
                     ]
-                  },
-                  {
-                    "name": "Socket_15",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Nail"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 4
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_BOOL",
-                        "value": true
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_25",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Nail Material"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 13
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": ""
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_11",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Nail Radius"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "The radius of the cylinder"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 65554
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 3.4028234663852886e+38
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 0.005000000353902578
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_12",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Nail Head Thickness"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "The height of the cylinder"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 65554
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_FLOAT",
-                        "value": 0.0
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_FLOAT",
-                        "value": 3.4028234663852886e+38
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_FLOAT",
-                        "value": 0.005000000353902578
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_13",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Nail Vertices"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "The number of vertices on the top and bottom circles"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": 3
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 512
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 6
-                      }
-                    ]
                   }
                 ]
               },
@@ -9432,12 +9574,22 @@
                 "type": "IDP_GROUP",
                 "value": [
                   {
-                    "name": "open_22",
+                    "name": "open_41",
+                    "type": "IDP_BOOL",
+                    "value": true
+                  },
+                  {
+                    "name": "open_42",
                     "type": "IDP_BOOL",
                     "value": true
                   },
                   {
                     "name": "open_14",
+                    "type": "IDP_BOOL",
+                    "value": true
+                  },
+                  {
+                    "name": "open_22",
                     "type": "IDP_BOOL",
                     "value": true
                   }
@@ -35870,8 +36022,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 191082,
-      "hash": "SHA256:c32c5a769e070ca69d01c253b35bbb0c598e4207549cccc5d20795cda8b8fbd3",
+      "size_in_bytes": 197230,
+      "hash": "SHA256:273cfb420265a1d6c08c818fd972f3076feadd4e7f8c29876c683bc8ef08a56b",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
