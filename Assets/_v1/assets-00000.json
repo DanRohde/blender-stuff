@@ -8388,7 +8388,7 @@
                       {
                         "name": "type",
                         "type": "IDP_INT",
-                        "value": 15
+                        "value": 4
                       },
                       {
                         "name": "description",
@@ -8397,46 +8397,8 @@
                       },
                       {
                         "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 1
-                      },
-                      {
-                        "name": "items",
-                        "type": "IDP_GROUP",
-                        "value": [
-                          {
-                            "name": "Yes",
-                            "type": "IDP_GROUP",
-                            "value": [
-                              {
-                                "name": "value",
-                                "type": "IDP_INT",
-                                "value": 0
-                              },
-                              {
-                                "name": "description",
-                                "type": "IDP_STRING",
-                                "value": ""
-                              }
-                            ]
-                          },
-                          {
-                            "name": "No",
-                            "type": "IDP_GROUP",
-                            "value": [
-                              {
-                                "name": "value",
-                                "type": "IDP_INT",
-                                "value": 1
-                              },
-                              {
-                                "name": "description",
-                                "type": "IDP_STRING",
-                                "value": ""
-                              }
-                            ]
-                          }
-                        ]
+                        "type": "IDP_BOOL",
+                        "value": false
                       }
                     ]
                   },
@@ -9674,6 +9636,73 @@
                         "value": 9
                       }
                     ]
+                  },
+                  {
+                    "name": "Socket_49",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Gate"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_50",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Edge Index"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": -2147483648
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 2147483647
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 0
+                      }
+                    ]
                   }
                 ]
               },
@@ -9698,6 +9727,11 @@
                   },
                   {
                     "name": "open_22",
+                    "type": "IDP_BOOL",
+                    "value": true
+                  },
+                  {
+                    "name": "open_48",
                     "type": "IDP_BOOL",
                     "value": true
                   }
@@ -36182,8 +36216,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 234759,
-      "hash": "SHA256:914783e4f12c2a2e1140a1633675b87d67980fedf6c6c703b1a0c00ca84b4492",
+      "size_in_bytes": 239362,
+      "hash": "SHA256:8d25e8724e0989508159af784680f2d31f20c486ce85c90cdcfa0472928536eb",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
