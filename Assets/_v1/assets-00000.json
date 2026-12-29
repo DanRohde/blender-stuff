@@ -8048,7 +8048,7 @@
       },
       "thumbnail": {
         "url": "Geometry%20Nodes/Fences/classic_fence1_thumbnails/Nodetree/classic-fence-1-jb75.webp",
-        "hash": "SHA256:53b3c038fa082dc3534b69e1507e9afdbde8adff7c4f14d4ca130838a190871d"
+        "hash": "SHA256:3d06136100e93d1c2202a11e06fda46fcd30ee4209b3fc2c3575b37784c33b0b"
       },
       "meta": {
         "catalog_id": "f002d993-cb93-44d7-be22-4517325194ea",
@@ -8372,7 +8372,7 @@
                       {
                         "name": "default_value",
                         "type": "IDP_INT",
-                        "value": 0
+                        "value": 1
                       },
                       {
                         "name": "items",
@@ -36022,8 +36022,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 197230,
-      "hash": "SHA256:273cfb420265a1d6c08c818fd972f3076feadd4e7f8c29876c683bc8ef08a56b",
+      "size_in_bytes": 226446,
+      "hash": "SHA256:18ac1a19db475cba07645252adff6a3e2b890237fb192d2b263f657231bff2dc",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
