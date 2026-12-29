@@ -6621,7 +6621,7 @@
       },
       "thumbnail": {
         "url": "Geometry%20Nodes/Fences/chain-link_fence_thumbnails/Nodetree/chain-link-fence-jb75.webp",
-        "hash": "SHA256:47778dd14bf635db830177c2aa63a1b8d44a41db9d349744183852af0a69568b"
+        "hash": "SHA256:a2cc9fec234a067f77e6796221e8f51349c22e63ad3b8241a9e201e5bce9c363"
       },
       "meta": {
         "catalog_id": "f002d993-cb93-44d7-be22-4517325194ea",
@@ -7440,6 +7440,32 @@
                         "name": "default_value",
                         "type": "IDP_INT",
                         "value": 8
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_41",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Realize"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Which top-level instances to realize"
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
                       }
                     ]
                   },
@@ -36015,15 +36041,15 @@
     },
     {
       "path": "Geometry Nodes/Fences/chain-link_fence.blend",
-      "size_in_bytes": 259799,
-      "hash": "SHA256:2418f84a384a7bf1fba996d72c612e93ae17fd72a452ab583efd743de05005b4",
+      "size_in_bytes": 264230,
+      "hash": "SHA256:4a3338190c2a887ecf7b093017ee4c67dd65657ddf3404403e3bf5b341e5787c",
       "url": "Geometry%20Nodes/Fences/chain-link_fence.blend",
       "blender_version": "5.3.31"
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 226446,
-      "hash": "SHA256:18ac1a19db475cba07645252adff6a3e2b890237fb192d2b263f657231bff2dc",
+      "size_in_bytes": 230789,
+      "hash": "SHA256:3df5f3057bb5e0bde296db30d58e09f41016852a9236003133dd34a5d1d3ab76",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
