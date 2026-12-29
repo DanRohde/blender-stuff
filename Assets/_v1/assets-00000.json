@@ -8924,7 +8924,7 @@
                       {
                         "name": "name",
                         "type": "IDP_STRING",
-                        "value": "Crossbar Segments"
+                        "value": "Crossbar Bevel Segments"
                       },
                       {
                         "name": "type",
@@ -9150,6 +9150,47 @@
                     ]
                   },
                   {
+                    "name": "Socket_46",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Nail Rotation"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -10000.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 10000.0
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      }
+                    ]
+                  },
+                  {
                     "name": "Socket_23",
                     "type": "IDP_GROUP",
                     "value": [
@@ -9316,6 +9357,47 @@
                         "name": "default_value",
                         "type": "IDP_FLOAT",
                         "value": 0.7853981852531433
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_47",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Pillar Offset"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 65554
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -10000.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 10000.0
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
                       }
                     ]
                   },
@@ -36100,8 +36182,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 231349,
-      "hash": "SHA256:0bc22809dfcc5c9e22f48fcd5c463201f6c0f13325681f8a63897375cb41ebd9",
+      "size_in_bytes": 234759,
+      "hash": "SHA256:914783e4f12c2a2e1140a1633675b87d67980fedf6c6c703b1a0c00ca84b4492",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
