@@ -11925,6 +11925,32 @@
                     ]
                   },
                   {
+                    "name": "Socket_33",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Realize"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Which top-level instances to realize"
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  },
+                  {
                     "name": "Socket_6",
                     "type": "IDP_GROUP",
                     "value": [
@@ -12878,6 +12904,32 @@
                         "name": "description",
                         "type": "IDP_STRING",
                         "value": ""
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_BOOL",
+                        "value": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_20",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Realize"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 4
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Which top-level instances to realize"
                       },
                       {
                         "name": "default_value",
@@ -36069,15 +36121,15 @@
     },
     {
       "path": "Geometry Nodes/Fences/modern_fence_1.blend",
-      "size_in_bytes": 418226,
-      "hash": "SHA256:c66e7a54080654697e6b9f319b37834a5c45e446c1bb8634de97d86e4c9a3c4e",
+      "size_in_bytes": 430235,
+      "hash": "SHA256:b059c05badd586d8c04632c9bc8c0845d7033629be93a60902e8d63413f25a31",
       "url": "Geometry%20Nodes/Fences/modern_fence_1.blend",
       "blender_version": "5.3.31"
     },
     {
       "path": "Geometry Nodes/Fences/modern_fence_2.blend",
-      "size_in_bytes": 178032,
-      "hash": "SHA256:1d65d14dcc64c7dc088e67ca04018952bbbda103f1c35da474f6f6c8c0f90004",
+      "size_in_bytes": 182225,
+      "hash": "SHA256:518b234100acc840abba57e6b729ad19b381ded05faed39328257109d2dae610",
       "url": "Geometry%20Nodes/Fences/modern_fence_2.blend",
       "blender_version": "5.3.31"
     },
