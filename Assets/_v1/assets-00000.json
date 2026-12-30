@@ -8074,7 +8074,7 @@
       },
       "thumbnail": {
         "url": "Geometry%20Nodes/Fences/classic_fence1_thumbnails/Nodetree/classic-fence-1-jb75.webp",
-        "hash": "SHA256:5c8836339547925b28a490a80562f5fa99d787898e46b02e0164e6b280b3606d"
+        "hash": "SHA256:2da035af7fe215c21a9c50526ffdc088ee2572093c1efd7ffd94ffd6e061f3f1"
       },
       "meta": {
         "catalog_id": "f002d993-cb93-44d7-be22-4517325194ea",
@@ -8203,6 +8203,47 @@
                         "name": "default_value",
                         "type": "IDP_BOOL",
                         "value": false
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_52",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Index"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Which element to retrieve a value from on the geometry"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": -2147483648
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 2147483647
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 0
                       }
                     ]
                   },
@@ -9670,7 +9711,7 @@
                       {
                         "name": "name",
                         "type": "IDP_STRING",
-                        "value": "Edge Index"
+                        "value": "Gate Edge Index"
                       },
                       {
                         "name": "type",
@@ -9701,6 +9742,47 @@
                         "name": "default_value",
                         "type": "IDP_INT",
                         "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_51",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Gate Rotation Angle"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 327696
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.1415927410125732
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.0
                       }
                     ]
                   }
@@ -36216,8 +36298,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 239362,
-      "hash": "SHA256:8d25e8724e0989508159af784680f2d31f20c486ce85c90cdcfa0472928536eb",
+      "size_in_bytes": 259922,
+      "hash": "SHA256:7332eb2bc78dee4b1aa4836e48b61fba2860167e08dad457dc01d95374a415a1",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
