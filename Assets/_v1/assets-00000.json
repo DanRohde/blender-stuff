@@ -8074,7 +8074,7 @@
       },
       "thumbnail": {
         "url": "Geometry%20Nodes/Fences/classic_fence1_thumbnails/Nodetree/classic-fence-1-jb75.webp",
-        "hash": "SHA256:2da035af7fe215c21a9c50526ffdc088ee2572093c1efd7ffd94ffd6e061f3f1"
+        "hash": "SHA256:37d1737ee8cd9750ad5fa5eb34f9354f40ccabd2716aa9e7826adc8d98897282"
       },
       "meta": {
         "catalog_id": "f002d993-cb93-44d7-be22-4517325194ea",
@@ -8203,47 +8203,6 @@
                         "name": "default_value",
                         "type": "IDP_BOOL",
                         "value": false
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Socket_52",
-                    "type": "IDP_GROUP",
-                    "value": [
-                      {
-                        "name": "name",
-                        "type": "IDP_STRING",
-                        "value": "Index"
-                      },
-                      {
-                        "name": "type",
-                        "type": "IDP_INT",
-                        "value": 6
-                      },
-                      {
-                        "name": "description",
-                        "type": "IDP_STRING",
-                        "value": "Which element to retrieve a value from on the geometry"
-                      },
-                      {
-                        "name": "subtype",
-                        "type": "IDP_INT",
-                        "value": 0
-                      },
-                      {
-                        "name": "min",
-                        "type": "IDP_INT",
-                        "value": -2147483648
-                      },
-                      {
-                        "name": "max",
-                        "type": "IDP_INT",
-                        "value": 2147483647
-                      },
-                      {
-                        "name": "default_value",
-                        "type": "IDP_INT",
-                        "value": 0
                       }
                     ]
                   },
@@ -9772,17 +9731,181 @@
                       {
                         "name": "min",
                         "type": "IDP_FLOAT",
-                        "value": 0.0
+                        "value": -6.2831854820251465
                       },
                       {
                         "name": "max",
                         "type": "IDP_FLOAT",
-                        "value": 3.1415927410125732
+                        "value": 6.2831854820251465
                       },
                       {
                         "name": "default_value",
                         "type": "IDP_FLOAT",
                         "value": 0.0
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_56",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Ground Clearance"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": ""
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 65554
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_FLOAT",
+                        "value": -3.4028234663852886e+38
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_FLOAT",
+                        "value": 3.4028234663852886e+38
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_FLOAT",
+                        "value": 0.05000000074505806
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_52",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Gate Pivot Point Index"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "Which element to retrieve a value from on the geometry"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": -2147483648
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 2147483647
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_53",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Gate Slat Delete Start Size"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "The amount of points to select from the start of each spline"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 2147483647
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 0
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Socket_54",
+                    "type": "IDP_GROUP",
+                    "value": [
+                      {
+                        "name": "name",
+                        "type": "IDP_STRING",
+                        "value": "Gate Slat Delete End Size"
+                      },
+                      {
+                        "name": "type",
+                        "type": "IDP_INT",
+                        "value": 6
+                      },
+                      {
+                        "name": "description",
+                        "type": "IDP_STRING",
+                        "value": "The amount of points to select from the end of each spline"
+                      },
+                      {
+                        "name": "subtype",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "min",
+                        "type": "IDP_INT",
+                        "value": 0
+                      },
+                      {
+                        "name": "max",
+                        "type": "IDP_INT",
+                        "value": 2147483647
+                      },
+                      {
+                        "name": "default_value",
+                        "type": "IDP_INT",
+                        "value": 1
                       }
                     ]
                   }
@@ -9814,6 +9937,11 @@
                   },
                   {
                     "name": "open_48",
+                    "type": "IDP_BOOL",
+                    "value": true
+                  },
+                  {
+                    "name": "open_55",
                     "type": "IDP_BOOL",
                     "value": true
                   }
@@ -36298,8 +36426,8 @@
     },
     {
       "path": "Geometry Nodes/Fences/classic_fence1.blend",
-      "size_in_bytes": 259922,
-      "hash": "SHA256:7332eb2bc78dee4b1aa4836e48b61fba2860167e08dad457dc01d95374a415a1",
+      "size_in_bytes": 269396,
+      "hash": "SHA256:f4601f5a047f08b7149f2df8c6934cba39df236b29a9597669106de7d034a7f6",
       "url": "Geometry%20Nodes/Fences/classic_fence1.blend",
       "blender_version": "5.3.31"
     },
